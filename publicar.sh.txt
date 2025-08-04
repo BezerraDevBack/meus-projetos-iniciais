@@ -1,0 +1,5 @@
+#!/bin/bash
+MENSAGEM=${1:-"Atualização automática"}
+git add .
+git commit -m "$MENSAGEM"
+git push origin main
