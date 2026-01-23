@@ -1,0 +1,36 @@
+
+        ================================================================
+                                CONTRATO DE LOCAÇÃO
+                                Nº DO CONTRATO: 1
+        ================================================================
+        
+        LOCADOR: Empresa de Construção Civil XPTO
+        
+        LOCATÁRIO:
+        Nome: Adriana Maneira Franca
+        CPF/CNPJ: 07191543671
+        Endereço: Av. Alberto Toloi 185
+        Telefone: 16 982626878
+        
+        OBJETO DA LOCAÇÃO:
+        Material: Maison
+        Quantidade: 1
+        Dias Contratados: 100
+        
+        LOCAL DE ENTREGA:
+        Av. Alberto Toloi 185, Quitandinha, Araraquara-SP
+        
+        VALORES E PRAZOS:
+        Data Início: 01/12/2025
+        Valor Total: R$ 0.50
+        Forma Pagamento: Cartão
+        
+        CLÁUSULAS:
+        1. O material deve ser devolvido nas mesmas condições.
+        2. Atrasos sujeitos a multa diária.
+        
+        _________________________          _________________________
+             Assinatura Locador                 Assinatura Locatário
+             
+        Data de emissão: 29/11/2025
+        
